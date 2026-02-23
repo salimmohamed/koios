@@ -1,0 +1,29 @@
+# Auth credentials - NEVER commit
+auth/
+*.cookies
+*cookies*.json
+
+# Environment variables
+.env
+.env.*
+
+# Generated data (created by the agent)
+memory/
+daily-briefs/
+classes/
+heartbeat-state.json
+*.sqlite
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# OpenClaw internal
+.openclaw/
+.pi/
